@@ -9,6 +9,11 @@ Configuration files for a Neurobagel deployment.
     </a>
 </div>
 
+> [!IMPORTANT]
+> **Development of this repo has moved to the Neurobagel monorepo, [neurobagel/neurobagel](https://github.com/neurobagel/neurobagel)**, in the [`recipes`](https://github.com/neurobagel/neurobagel/tree/main/recipes) folder.
+> The [neurobagel/recipes](https://github.com/neurobagel/recipes) repository is now a read-only mirror of that folder: please open issues and pull requests in the monorepo.
+> To contribute, see [Working in the monorepo](#working-in-the-monorepo).
+
 ## How to use
 
 For detailed instructions on deploying Neurobagel for your use case, see the official Neurobagel documentation on [setting up a local knowledge graph (node)](https://neurobagel.org/user_guide/getting_started/) and [configuration options](https://neurobagel.org/user_guide/config/).
