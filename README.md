@@ -4,9 +4,6 @@
 
 Configuration files for a Neurobagel deployment.
 
-<a href="https://github.com/neurobagel/recipes/actions/workflows/compatibility.yaml">
-        <img src="https://img.shields.io/github/actions/workflow/status/neurobagel/query-tool/component-test.yaml?color=8FBC8F&label=Tool version compatibility test&style=flat-square" alt="Tool version compatibility test">
-    </a>
 </div>
 
 > [!IMPORTANT]
@@ -68,4 +65,4 @@ docker compose ps
 docker compose down -v
 ```
 
-recipes' own tests (`.github/workflows` in this folder) run in the neurobagel/recipes repository, on the mirror's pull requests and on their schedule. Pull request titles must be conventional commits, and releases (tags `recipes-v<version>`) are made from the monorepo; see [DEVELOPING.md](https://github.com/neurobagel/neurobagel/blob/main/DEVELOPING.md).
+Pull request titles must be conventional commits, and releases (tags `recipes-v<version>`) are made from the monorepo; see [DEVELOPING.md](https://github.com/neurobagel/neurobagel/blob/main/DEVELOPING.md).
