@@ -23,6 +23,10 @@ For detailed instructions on deploying Neurobagel for your use case, see the off
     ```
 
 2. Copy and rename the required template configuration files
+   
+    > [!NOTE]
+    > Instead of editing these files by hand, consider [using the `configure-nb` tool](https://neurobagel.org/user_guide/production_deployment/#install-the-neurobagel-configuration-wizard).
+   > You can install it with `pip install configure-nb`
 
     ```bash
     cp template.env .env
